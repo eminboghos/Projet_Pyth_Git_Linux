@@ -8,8 +8,8 @@ CAC 40, using one year of daily prices from Yahoo Finance.
 Python 3.12 or later and Git are required.
 
 ```bash
-git clone https://github.com/eminboghos/Projet_Pyth_Git_Linux.git
-cd Projet_Pyth_Git_Linux
+git clone https://github.com/eminboghos/esilv-marketpulse-if6-t02.git
+cd esilv-marketpulse-if6-t02
 python3 -m venv .venv
 source .venv/bin/activate   # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
