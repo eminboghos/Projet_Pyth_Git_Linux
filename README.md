@@ -21,7 +21,7 @@ python -m pip install -r requirements.txt
 python -m src.dashboard.app
 ```
 
-Open http://127.0.0.1:8050 (internet connection required). Ctrl+C to stop.
+Open http://127.0.0.1:8050 . Ctrl+C to stop.
 
 ## Usage
 
