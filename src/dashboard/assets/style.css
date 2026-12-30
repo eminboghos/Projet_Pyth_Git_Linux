@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+  font: 15px Arial, sans-serif;
+}
+
+.page {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  gap: 30px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+header strong {
+  font-size: 20px;
+}
+
+h1 {
+  margin: 28px 0 6px;
+  font-size: 25px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+p {
+  margin: 0;
+  color: #666666;
+  font-size: 14px;
+}
+
+.note {
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+/* Page and period choices: radio buttons displayed as text links */
+.choices {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.choices label {
+  margin: 0;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+  color: #1d4f91;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.choices input {
+  position: absolute;
+  opacity: 0;
+}
+
+.choices label:has(input:checked) {
+  border-color: #1a1a1a;
+  color: #1a1a1a;
+  font-weight: bold;
+}
+
+.choices label:has(input:focus-visible) {
+  outline: 2px solid #1d4f91;
+}
+
+.period {
+  justify-content: flex-end;
+  margin-top: 26px;
+  /* Stay above the chart title, otherwise the choices cannot be clicked */
+  position: relative;
+  z-index: 1;
+}
+
+/* Put the chart title on the same line as the period */
+.content {
+  min-height: 300px;
+}
+
+@media (min-width: 800px) {
+  .content {
+    margin-top: -22px;
+  }
+}
+
+#refresh {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1d4f91;
+  font: inherit;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 8px 0 8px 12px;
+  border-bottom: 1px solid #1a1a1a;
+  color: #666666;
+  font-size: 13px;
+  font-weight: normal;
+  text-align: right;
+}
+
+td {
+  padding: 12px 0 12px 12px;
+  border-bottom: 1px solid #dddddd;
+  font-size: 16px;
+  text-align: right;
+}
+
+th:first-child,
+td:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+.key {
+  display: inline-block;
+  width: 16px;
+  height: 3px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
